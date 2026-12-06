@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#05080c" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<title>AI 工作流工坊</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="icon.svg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="topbar">
+    <div class="title-block">
+      <button id="nameBtn" class="name" title="点击重命名">窗台橘猫 · 水彩</button>
+      <div id="subtitle" class="subtitle">0 节点 · 0 连线 · 未配置</div>
+    </div>
+    <div class="top-actions">
+      <span id="statusPill" class="pill"><i></i><span>待配置</span></span>
+      <button id="modelsBtn" class="icon-btn" aria-label="模型库">▤</button>
+      <button id="settingsBtn" class="icon-btn" aria-label="设置">⚙</button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner">
+    <span>还没有连接云端模型，出图会失败</span>
+    <button id="bannerBtn">去设置</button>
+  </div>
+
+  <main id="viewport">
+    <div id="grid"></div>
+    <div id="stage">
+      <svg id="wires" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div id="nodes"></div>
+    </div>
+
+    <div id="zoombar">
+      <span class="hint">拖空白平移</span>
+      <button data-zoom="out" aria-label="缩小">−</button>
+      <span id="zoomLabel">100%</span>
+      <button data-zoom="in" aria-label="放大">＋</button>
+      <button data-zoom="reset" class="reset">1:1</button>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+  </main>
+
+  <nav id="bottombar">
+    <button data-action="palette"><b>＋</b><span>节点</span></button>
+    <button data-action="arrange"><b>▦</b><span>整理</span></button>
+    <button data-action="logs"><b>≡</b><span>日志</span></button>
+    <button data-action="run" class="primary"><b>▶</b><span>运行</span></button>
+  </nav>
+
+  <div id="sheets"></div>
+  <script src="app.js"></script>
+</body>
+</html>
