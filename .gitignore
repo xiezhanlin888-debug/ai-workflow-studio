@@ -1,1 +1,6 @@
-LnRva2VuCnRvb2xzLy50b2tlbgphbmRyb2lkLy5ncmFkbGUvCmFuZHJvaWQvYXBwL2J1aWxkLwphbmRyb2lkL2J1aWxkLwouRFNfU3RvcmUK
+.token
+tools/.token
+android/.gradle/
+android/app/build/
+android/build/
+.DS_Store

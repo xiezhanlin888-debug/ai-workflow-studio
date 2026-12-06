@@ -1,1 +1,176 @@
-cGFja2FnZSBjb20uYWlmbG93LnN0dWRpbwoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuYXBwLkRvd25sb2FkTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRlbnRWYWx1ZXMKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLm9zLkVudmlyb25tZW50CmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLk1lZGlhU3RvcmUKaW1wb3J0IGFuZHJvaWQudXRpbC5CYXNlNjQKaW1wb3J0IGFuZHJvaWQud2Via2l0LkphdmFzY3JpcHRJbnRlcmZhY2UKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYkNocm9tZUNsaWVudAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViUmVzb3VyY2VSZXF1ZXN0CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJSZXNvdXJjZVJlc3BvbnNlCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJTZXR0aW5ncwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldwppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHgud2Via2l0LldlYlZpZXdBc3NldExvYWRlcgppbXBvcnQgYW5kcm9pZHgud2Via2l0LldlYlZpZXdDbGllbnRDb21wYXQKaW1wb3J0IGphdmEuaW8uRmlsZQoKY2xhc3MgTWFpbkFjdGl2aXR5IDogQXBwQ29tcGF0QWN0aXZpdHkoKSB7CgogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgd2ViVmlldzogV2ViVmlldwoKICAgIEBTdXBwcmVzc0xpbnQoIlNldEphdmFTY3JpcHRFbmFibGVkIikKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCgogICAgICAgIHdlYlZpZXcgPSBXZWJWaWV3KHRoaXMpCiAgICAgICAgc2V0Q29udGVudFZpZXcod2ViVmlldykKCiAgICAgICAgdmFsIGFzc2V0TG9hZGVyID0gV2ViVmlld0Fzc2V0TG9hZGVyLkJ1aWxkZXIoKQogICAgICAgICAgICAuYWRkUGF0aEhhbmRsZXIoIi9hc3NldHMvIiwgV2ViVmlld0Fzc2V0TG9hZGVyLkFzc2V0c1BhdGhIYW5kbGVyKHRoaXMpKQogICAgICAgICAgICAuYnVpbGQoKQoKICAgICAgICB3ZWJWaWV3LnNldHRpbmdzLmFwcGx5IHsKICAgICAgICAgICAgamF2YVNjcmlwdEVuYWJsZWQgPSB0cnVlCiAgICAgICAgICAgIGRvbVN0b3JhZ2VFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBkYXRhYmFzZUVuYWJsZWQgPSB0cnVlCiAgICAgICAgICAgIG1lZGlhUGxheWJhY2tSZXF1aXJlc1VzZXJHZXN0dXJlID0gZmFsc2UKICAgICAgICAgICAgYWxsb3dGaWxlQWNjZXNzID0gZmFsc2UKICAgICAgICAgICAgYWxsb3dDb250ZW50QWNjZXNzID0gZmFsc2UKICAgICAgICAgICAgc2V0U3VwcG9ydFpvb20oZmFsc2UpCiAgICAgICAgICAgIGJ1aWx0SW5ab29tQ29udHJvbHMgPSBmYWxzZQogICAgICAgICAgICBtaXhlZENvbnRlbnRNb2RlID0gV2ViU2V0dGluZ3MuTUlYRURfQ09OVEVOVF9ORVZFUl9BTExPVwogICAgICAgICAgICB1c2VyQWdlbnRTdHJpbmcgPSB1c2VyQWdlbnRTdHJpbmcgKyAiIEFJRmxvd1N0dWRpby8xLjAiCiAgICAgICAgfQoKICAgICAgICB3ZWJWaWV3LndlYlZpZXdDbGllbnQgPSBvYmplY3QgOiBXZWJWaWV3Q2xpZW50Q29tcGF0KCkgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gc2hvdWxkSW50ZXJjZXB0UmVxdWVzdCgKICAgICAgICAgICAgICAgIHZpZXc6IFdlYlZpZXcsCiAgICAgICAgICAgICAgICByZXF1ZXN0OiBXZWJSZXNvdXJjZVJlcXVlc3QsCiAgICAgICAgICAgICk6IFdlYlJlc291cmNlUmVzcG9uc2U/IHsKICAgICAgICAgICAgICAgIHJldHVybiBhc3NldExvYWRlci5zaG91bGRJbnRlcmNlcHRSZXF1ZXN0KHJlcXVlc3QudXJsKQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gc2hvdWxkT3ZlcnJpZGVVcmxMb2FkaW5nKAogICAgICAgICAgICAgICAgdmlldzogV2ViVmlldywKICAgICAgICAgICAgICAgIHJlcXVlc3Q6IFdlYlJlc291cmNlUmVxdWVzdCwKICAgICAgICAgICAgKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICB2YWwgdXJsID0gcmVxdWVzdC51cmwKICAgICAgICAgICAgICAgIGlmICh1cmwuaG9zdCA9PSAiYXBwYXNzZXRzLmFuZHJvaWRwbGF0Zm9ybS5uZXQiKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICAgICAgICAgIHN0YXJ0QWN0aXZpdHkoYW5kcm9pZC5jb250ZW50LkludGVudChhbmRyb2lkLmNvbnRlbnQuSW50ZW50LkFDVElPTl9WSUVXLCB1cmwpKQogICAgICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgd2ViVmlldy53ZWJDaHJvbWVDbGllbnQgPSBXZWJDaHJvbWVDbGllbnQoKQoKICAgICAgICB3ZWJWaWV3LmFkZEphdmFzY3JpcHRJbnRlcmZhY2UoQnJpZGdlKHRoaXMpLCAiQW5kcm9pZFNhdmVyIikKCiAgICAgICAgd2ViVmlldy5zZXREb3dubG9hZExpc3RlbmVyIHsgdXJsLCBfLCBfLCBtaW1lVHlwZSwgXyAtPgogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIHVybC5zdGFydHNXaXRoKCJkYXRhOiIpIC0+IHNhdmVEYXRhVXJsKHVybCwgbWltZVR5cGUpCiAgICAgICAgICAgICAgICB1cmwuc3RhcnRzV2l0aCgiYmxvYjoiKSAtPiBVbml0CiAgICAgICAgICAgICAgICBlbHNlIC0+IHRyeSB7CiAgICAgICAgICAgICAgICAgICAgc3RhcnRBY3Rpdml0eShhbmRyb2lkLmNvbnRlbnQuSW50ZW50KGFuZHJvaWQuY29udGVudC5JbnRlbnQuQUNUSU9OX1ZJRVcsIFVyaS5wYXJzZSh1cmwpKSkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICB3ZWJWaWV3LmxvYWRVcmwoImh0dHBzOi8vYXBwYXNzZXRzLmFuZHJvaWRwbGF0Zm9ybS5uZXQvYXNzZXRzL3d3dy9pbmRleC5odG1sIikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYXZlRGF0YVVybCh1cmw6IFN0cmluZywgbWltZVR5cGU6IFN0cmluZykgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBjb21tYSA9IHVybC5pbmRleE9mKCcsJykKICAgICAgICAgICAgaWYgKGNvbW1hIDwgMCkgcmV0dXJuCiAgICAgICAgICAgIHZhbCBoZWFkZXIgPSB1cmwuc3Vic3RyaW5nKDUsIGNvbW1hKQogICAgICAgICAgICB2YWwgaXNCYXNlNjQgPSBoZWFkZXIuY29udGFpbnMoImJhc2U2NCIpCiAgICAgICAgICAgIHZhbCBtaW1lID0gaGVhZGVyLnN1YnN0cmluZ0JlZm9yZSgnOycpLmlmQmxhbmsgeyBtaW1lVHlwZS5pZkJsYW5rIHsgImFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbSIgfSB9CiAgICAgICAgICAgIHZhbCBwYXlsb2FkID0gdXJsLnN1YnN0cmluZyhjb21tYSArIDEpCiAgICAgICAgICAgIHZhbCBieXRlcyA9IGlmIChpc0Jhc2U2NCkgQmFzZTY0LmRlY29kZShwYXlsb2FkLCBCYXNlNjQuREVGQVVMVCkgZWxzZSBVcmkuZGVjb2RlKHBheWxvYWQpLnRvQnl0ZUFycmF5KCkKICAgICAgICAgICAgQnJpZGdlKHRoaXMpLndyaXRlQnl0ZXMoImFpZmxvdy0ke1N5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpfSIsIG1pbWUsIGJ5dGVzKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25CYWNrUHJlc3NlZCgpIHsKICAgICAgICBpZiAoOjp3ZWJWaWV3LmlzSW5pdGlhbGl6ZWQgJiYgd2ViVmlldy5jYW5Hb0JhY2soKSkgd2ViVmlldy5nb0JhY2soKSBlbHNlIHN1cGVyLm9uQmFja1ByZXNzZWQoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgaWYgKDo6d2ViVmlldy5pc0luaXRpYWxpemVkKSB7CiAgICAgICAgICAgIHdlYlZpZXcucmVtb3ZlSmF2YXNjcmlwdEludGVyZmFjZSgiQW5kcm9pZFNhdmVyIikKICAgICAgICAgICAgd2ViVmlldy5kZXN0cm95KCkKICAgICAgICB9CiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgIH0KCiAgICBjbGFzcyBCcmlkZ2UocHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCkgewoKICAgICAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgICAgIGZ1biBzYXZlQmFzZTY0KG5hbWU6IFN0cmluZywgbWltZTogU3RyaW5nLCBiYXNlNjQ6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCBieXRlcyA9IEJhc2U2NC5kZWNvZGUoYmFzZTY0LCBCYXNlNjQuREVGQVVMVCkKICAgICAgICAgICAgICAgIHdyaXRlQnl0ZXMobmFtZSwgbWltZSwgYnl0ZXMpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgICAgICBmdW4gc2F2ZVVybCh1cmw6IFN0cmluZywgbmFtZTogU3RyaW5nLCBtaW1lOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgcmVxdWVzdCA9IERvd25sb2FkTWFuYWdlci5SZXF1ZXN0KFVyaS5wYXJzZSh1cmwpKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgc2V0VGl0bGUobmFtZSkKICAgICAgICAgICAgICAgICAgICBpZiAobWltZS5pc05vdEJsYW5rKCkpIHNldE1pbWVUeXBlKG1pbWUpCiAgICAgICAgICAgICAgICAgICAgc2V0Tm90aWZpY2F0aW9uVmlzaWJpbGl0eShEb3dubG9hZE1hbmFnZXIuUmVxdWVzdC5WSVNJQklMSVRZX1ZJU0lCTEVfTk9USUZZX0NPTVBMRVRFRCkKICAgICAgICAgICAgICAgICAgICBzZXREZXN0aW5hdGlvbkluRXh0ZXJuYWxQdWJsaWNEaXIoRW52aXJvbm1lbnQuRElSRUNUT1JZX0RPV05MT0FEUywgbmFtZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBkbSA9IGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LkRPV05MT0FEX1NFUlZJQ0UpIGFzIERvd25sb2FkTWFuYWdlcgogICAgICAgICAgICAgICAgZG0uZW5xdWV1ZShyZXF1ZXN0KQogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGZ1biB3cml0ZUJ5dGVzKG5hbWU6IFN0cmluZywgbWltZTogU3RyaW5nLCBieXRlczogQnl0ZUFycmF5KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHZhbCBzYWZlTmFtZSA9IGlmIChuYW1lLmlzQmxhbmsoKSkgImFpZmxvdy0ke1N5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpfSIgZWxzZSBuYW1lCiAgICAgICAgICAgIHZhbCBzYWZlTWltZSA9IG1pbWUuaWZCbGFuayB7ICJhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0iIH0KICAgICAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUSkgewogICAgICAgICAgICAgICAgICAgIHZhbCB2YWx1ZXMgPSBDb250ZW50VmFsdWVzKCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBwdXQoTWVkaWFTdG9yZS5Eb3dubG9hZHMuRElTUExBWV9OQU1FLCBzYWZlTmFtZSkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KE1lZGlhU3RvcmUuRG93bmxvYWRzLk1JTUVfVFlQRSwgc2FmZU1pbWUpCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dChNZWRpYVN0b3JlLkRvd25sb2Fkcy5JU19QRU5ESU5HLCAxKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwgcmVzb2x2ZXIgPSBjb250ZXh0LmNvbnRlbnRSZXNvbHZlcgogICAgICAgICAgICAgICAgICAgIHZhbCB1cmkgPSByZXNvbHZlci5pbnNlcnQoTWVkaWFTdG9yZS5Eb3dubG9hZHMuRVhURVJOQUxfQ09OVEVOVF9VUkksIHZhbHVlcykKICAgICAgICAgICAgICAgICAgICAgICAgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICAgICAgcmVzb2x2ZXIub3Blbk91dHB1dFN0cmVhbSh1cmkpPy51c2UgeyBpdC53cml0ZShieXRlcykgfQogICAgICAgICAgICAgICAgICAgIHZhbHVlcy5jbGVhcigpCiAgICAgICAgICAgICAgICAgICAgdmFsdWVzLnB1dChNZWRpYVN0b3JlLkRvd25sb2Fkcy5JU19QRU5ESU5HLCAwKQogICAgICAgICAgICAgICAgICAgIHJlc29sdmVyLnVwZGF0ZSh1cmksIHZhbHVlcywgbnVsbCwgbnVsbCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGRpciA9IGNvbnRleHQuZ2V0RXh0ZXJuYWxGaWxlc0RpcihFbnZpcm9ubWVudC5ESVJFQ1RPUllfRE9XTkxPQURTKSA/OiBjb250ZXh0LmZpbGVzRGlyCiAgICAgICAgICAgICAgICAgICAgZGlyLm1rZGlycygpCiAgICAgICAgICAgICAgICAgICAgRmlsZShkaXIsIHNhZmVOYW1lKS53cml0ZUJ5dGVzKGJ5dGVzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package com.aiflow.studio
+
+import android.annotation.SuppressLint
+import android.app.DownloadManager
+import android.content.ContentValues
+import android.content.Context
+import android.net.Uri
+import android.os.Build
+import android.os.Bundle
+import android.os.Environment
+import android.provider.MediaStore
+import android.util.Base64
+import android.webkit.JavascriptInterface
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebResourceResponse
+import android.webkit.WebSettings
+import android.webkit.WebView
+import androidx.appcompat.app.AppCompatActivity
+import androidx.webkit.WebViewAssetLoader
+import androidx.webkit.WebViewClientCompat
+import java.io.File
+
+class MainActivity : AppCompatActivity() {
+
+    private lateinit var webView: WebView
+
+    @SuppressLint("SetJavaScriptEnabled")
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        webView = WebView(this)
+        setContentView(webView)
+
+        val assetLoader = WebViewAssetLoader.Builder()
+            .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
+            .build()
+
+        webView.settings.apply {
+            javaScriptEnabled = true
+            domStorageEnabled = true
+            databaseEnabled = true
+            mediaPlaybackRequiresUserGesture = false
+            allowFileAccess = false
+            allowContentAccess = false
+            setSupportZoom(false)
+            builtInZoomControls = false
+            mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
+            userAgentString = userAgentString + " AIFlowStudio/1.0"
+        }
+
+        webView.webViewClient = object : WebViewClientCompat() {
+            override fun shouldInterceptRequest(
+                view: WebView,
+                request: WebResourceRequest,
+            ): WebResourceResponse? {
+                return assetLoader.shouldInterceptRequest(request.url)
+            }
+
+            override fun shouldOverrideUrlLoading(
+                view: WebView,
+                request: WebResourceRequest,
+            ): Boolean {
+                val url = request.url
+                if (url.host == "appassets.androidplatform.net") return false
+                return try {
+                    startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, url))
+                    true
+                } catch (e: Exception) {
+                    true
+                }
+            }
+        }
+
+        webView.webChromeClient = WebChromeClient()
+
+        webView.addJavascriptInterface(Bridge(this), "AndroidSaver")
+
+        webView.setDownloadListener { url, _, _, mimeType, _ ->
+            when {
+                url.startsWith("data:") -> saveDataUrl(url, mimeType)
+                url.startsWith("blob:") -> Unit
+                else -> try {
+                    startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, Uri.parse(url)))
+                } catch (e: Exception) {
+                }
+            }
+        }
+
+        webView.loadUrl("https://appassets.androidplatform.net/assets/www/index.html")
+    }
+
+    private fun saveDataUrl(url: String, mimeType: String) {
+        try {
+            val comma = url.indexOf(',')
+            if (comma < 0) return
+            val header = url.substring(5, comma)
+            val isBase64 = header.contains("base64")
+            val mime = header.substringBefore(';').ifBlank { mimeType.ifBlank { "application/octet-stream" } }
+            val payload = url.substring(comma + 1)
+            val bytes = if (isBase64) Base64.decode(payload, Base64.DEFAULT) else Uri.decode(payload).toByteArray()
+            Bridge(this).writeBytes("aiflow-${System.currentTimeMillis()}", mime, bytes)
+        } catch (e: Exception) {
+        }
+    }
+
+    override fun onBackPressed() {
+        if (::webView.isInitialized && webView.canGoBack()) webView.goBack() else super.onBackPressed()
+    }
+
+    override fun onDestroy() {
+        if (::webView.isInitialized) {
+            webView.removeJavascriptInterface("AndroidSaver")
+            webView.destroy()
+        }
+        super.onDestroy()
+    }
+
+    class Bridge(private val context: Context) {
+
+        @JavascriptInterface
+        fun saveBase64(name: String, mime: String, base64: String): Boolean {
+            return try {
+                val bytes = Base64.decode(base64, Base64.DEFAULT)
+                writeBytes(name, mime, bytes)
+            } catch (e: Exception) {
+                false
+            }
+        }
+
+        @JavascriptInterface
+        fun saveUrl(url: String, name: String, mime: String): Boolean {
+            return try {
+                val request = DownloadManager.Request(Uri.parse(url)).apply {
+                    setTitle(name)
+                    if (mime.isNotBlank()) setMimeType(mime)
+                    setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
+                    setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, name)
+                }
+                val dm = context.getSystemService(Context.DOWNLOAD_SERVICE) as DownloadManager
+                dm.enqueue(request)
+                true
+            } catch (e: Exception) {
+                false
+            }
+        }
+
+        fun writeBytes(name: String, mime: String, bytes: ByteArray): Boolean {
+            val safeName = if (name.isBlank()) "aiflow-${System.currentTimeMillis()}" else name
+            val safeMime = mime.ifBlank { "application/octet-stream" }
+            return try {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                    val values = ContentValues().apply {
+                        put(MediaStore.Downloads.DISPLAY_NAME, safeName)
+                        put(MediaStore.Downloads.MIME_TYPE, safeMime)
+                        put(MediaStore.Downloads.IS_PENDING, 1)
+                    }
+                    val resolver = context.contentResolver
+                    val uri = resolver.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, values)
+                        ?: return false
+                    resolver.openOutputStream(uri)?.use { it.write(bytes) }
+                    values.clear()
+                    values.put(MediaStore.Downloads.IS_PENDING, 0)
+                    resolver.update(uri, values, null, null)
+                } else {
+                    val dir = context.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS) ?: context.filesDir
+                    dir.mkdirs()
+                    File(dir, safeName).writeBytes(bytes)
+                }
+                true
+            } catch (e: Exception) {
+                false
+            }
+        }
+    }
+}

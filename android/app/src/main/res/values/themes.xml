@@ -1,1 +1,9 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHlsZSBuYW1lPSJUaGVtZS5BSUZsb3ciIHBhcmVudD0iVGhlbWUuQXBwQ29tcGF0LkRheU5pZ2h0Lk5vQWN0aW9uQmFyIj4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOnN0YXR1c0JhckNvbG9yIj4jMDUwODBDPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bmF2aWdhdGlvbkJhckNvbG9yIj4jMDUwODBDPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93QmFja2dyb3VuZCI+IzA1MDgwQzwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0xpZ2h0U3RhdHVzQmFyIj5mYWxzZTwvaXRlbT4KICAgIDwvc3R5bGU+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AIFlow" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#05080C</item>
+        <item name="android:navigationBarColor">#05080C</item>
+        <item name="android:windowBackground">#05080C</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

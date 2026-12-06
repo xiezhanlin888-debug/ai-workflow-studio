@@ -1,1 +1,26 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzBiMWEyMiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTUiIHN0b3AtY29sb3I9IiMwZTJhMmEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWIxNDMwIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJhY2NlbnQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGNlMGE1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E3OGJmYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjYmcpIi8+CiAgPGcgc3Ryb2tlPSJ1cmwoI2FjY2VudCkiIHN0cm9rZS13aWR0aD0iMTAiIGZpbGw9Im5vbmUiIG9wYWNpdHk9IjAuNzUiPgogICAgPHBhdGggZD0iTTE1MCAxNzAgQzIxMCAxNzAgMjEwIDI0MCAyNzAgMjQwIi8+CiAgICA8cGF0aCBkPSJNMTUwIDM0MCBDMjEwIDM0MCAyMTAgMjcwIDI3MCAyNzAiLz4KICAgIDxwYXRoIGQ9Ik0zMDAgMjQwIEMzNDAgMjQwIDM0MCAzMDAgMzAwIDMyMCIvPgogIDwvZz4KICA8ZyBmaWxsPSIjMGYxNjIxIiBzdHJva2U9InVybCgjYWNjZW50KSIgc3Ryb2tlLXdpZHRoPSI4Ij4KICAgIDxyZWN0IHg9IjkyIiB5PSIxMzgiIHdpZHRoPSI4NiIgaGVpZ2h0PSI2NCIgcng9IjE2Ii8+CiAgICA8cmVjdCB4PSI5MiIgeT0iMzA4IiB3aWR0aD0iODYiIGhlaWdodD0iNjQiIHJ4PSIxNiIvPgogICAgPHJlY3QgeD0iMjYyIiB5PSIyMTIiIHdpZHRoPSI4NiIgaGVpZ2h0PSI4NiIgcng9IjE4Ii8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjM3OCIgY3k9IjMyMCIgcj0iMTYiIGZpbGw9IiM0Y2UwYTUiLz4KICA8Y2lyY2xlIGN4PSIzNzgiIGN5PSIzMjAiIHI9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0Y2UwYTUiIHN0cm9rZS13aWR0aD0iNiIgb3BhY2l0eT0iMC4zNSIvPgo8L3N2Zz4K
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1a22"/>
+      <stop offset="0.55" stop-color="#0e2a2a"/>
+      <stop offset="1" stop-color="#1b1430"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ce0a5"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g stroke="url(#accent)" stroke-width="10" fill="none" opacity="0.75">
+    <path d="M150 170 C210 170 210 240 270 240"/>
+    <path d="M150 340 C210 340 210 270 270 270"/>
+    <path d="M300 240 C340 240 340 300 300 320"/>
+  </g>
+  <g fill="#0f1621" stroke="url(#accent)" stroke-width="8">
+    <rect x="92" y="138" width="86" height="64" rx="16"/>
+    <rect x="92" y="308" width="86" height="64" rx="16"/>
+    <rect x="262" y="212" width="86" height="86" rx="18"/>
+  </g>
+  <circle cx="378" cy="320" r="16" fill="#4ce0a5"/>
+  <circle cx="378" cy="320" r="30" fill="none" stroke="#4ce0a5" stroke-width="6" opacity="0.35"/>
+</svg>
