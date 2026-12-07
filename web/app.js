@@ -77,6 +77,10 @@ const DEFAULT_SETTINGS = {
   apiKey: "",
   chatModel: "Qwen/Qwen2.5-7B-Instruct",
   imageModel: "Kwai-Kolors/Kolors",
+  textBaseUrl: "",
+  textApiKey: "",
+  imageBaseUrl: "",
+  imageApiKey: "",
   videoProvider: "zhipu",
   videoModel: "cogvideox-flash",
   videoSubmitUrl: "https://open.bigmodel.cn/api/paas/v4/videos/generations",
@@ -190,14 +194,15 @@ function render() {
 function updateTop() {
   const wf = state.workflow;
   $("#nameBtn").textContent = wf.name;
-  $("#subtitle").textContent = `${wf.nodes.length} 节点 · ${wf.edges.length} 连线 · ${state.settings.apiKey ? (state.settings.imageModel || "未选模型") : "未配置接口"}`;
+  const hasImageKey = !!imageConf().apiKey;
+  $("#subtitle").textContent = `${wf.nodes.length} 节点 · ${wf.edges.length} 连线 · ${hasImageKey ? (state.settings.imageModel || "未选模型") : "未配置图像接口"}`;
   const pill = $("#statusPill");
   const label = pill.querySelector("span");
   pill.classList.remove("ok", "warn", "run");
   if (state.running) { pill.classList.add("run"); label.textContent = "运行中"; }
-  else if (!state.settings.apiKey) { pill.classList.add("warn"); label.textContent = "待配置"; }
+  else if (!hasImageKey) { pill.classList.add("warn"); label.textContent = "待配置"; }
   else { pill.classList.add("ok"); label.textContent = "云端"; }
-  $("#banner").classList.toggle("show", !state.settings.apiKey);
+  $("#banner").classList.toggle("show", !hasImageKey);
   $("#bottombar button[data-action=run]").disabled = state.running;
   $("#bottombar button[data-action=run]").innerHTML = state.running
     ? "<b>■</b><span>取消</span>"
@@ -627,6 +632,28 @@ function authHeaders() {
   return { "Content-Type": "application/json", Authorization: `Bearer ${(state.settings.apiKey || "").trim()}` };
 }
 
+/** 文本接口：可单独指定，留空回退到主接口 */
+function textConf() {
+  const s = state.settings;
+  return {
+    baseUrl: (s.textBaseUrl || s.baseUrl || "").trim(),
+    apiKey: (s.textApiKey || s.apiKey || "").trim(),
+  };
+}
+
+/** 图像接口：可单独指定，留空回退到主接口 */
+function imageConf() {
+  const s = state.settings;
+  return {
+    baseUrl: (s.imageBaseUrl || s.baseUrl || "").trim(),
+    apiKey: (s.imageApiKey || s.apiKey || "").trim(),
+  };
+}
+
+function headersOf(conf) {
+  return { "Content-Type": "application/json", Authorization: `Bearer ${conf.apiKey}` };
+}
+
 async function errText(res) {
   let text = "";
   try { text = await res.text(); } catch (e) {}
@@ -640,11 +667,12 @@ async function errText(res) {
 
 async function apiChat(messages, temperature) {
   const s = state.settings;
-  if (!s.apiKey) throw new Error("还没有填写 API 密钥");
+  const conf = textConf();
+  if (!conf.apiKey) throw new Error("还没有填写文本接口密钥");
   if (!s.chatModel) throw new Error("还没有填写文本模型");
-  const res = await fetch(joinUrl(s.baseUrl, "/chat/completions"), {
+  const res = await fetch(joinUrl(conf.baseUrl, "/chat/completions"), {
     method: "POST",
-    headers: authHeaders(),
+    headers: headersOf(conf),
     body: JSON.stringify({ model: s.chatModel, messages, temperature: temperature == null ? 0.7 : temperature, max_tokens: 600 }),
   });
   if (!res.ok) throw new Error(await errText(res));
@@ -677,13 +705,14 @@ function pickItems(json) {
 
 async function apiImage({ prompt, negative, size, count, model }) {
   const s = state.settings;
-  if (!s.apiKey) throw new Error("还没有填写 API 密钥");
+  const conf = imageConf();
+  if (!conf.apiKey) throw new Error("还没有填写图像接口密钥");
   const useModel = (model || s.imageModel || "").trim();
   if (!useModel) throw new Error("还没有选择图像模型");
   const finalPrompt = negative && negative.trim() ? `${prompt}\n\nAvoid these elements: ${negative.trim()}` : prompt;
-  const res = await fetch(joinUrl(s.baseUrl, "/images/generations"), {
+  const res = await fetch(joinUrl(conf.baseUrl, "/images/generations"), {
     method: "POST",
-    headers: authHeaders(),
+    headers: headersOf(conf),
     body: JSON.stringify({ model: useModel, prompt: finalPrompt, n: clamp(count || 1, 1, 4), size }),
   });
   if (!res.ok) throw new Error(await errText(res));
@@ -744,8 +773,9 @@ async function apiVideo(prompt, model, onProgress) {
 
 async function listModels() {
   const s = state.settings;
-  if (!s.apiKey) throw new Error("还没有填写 API 密钥");
-  const res = await fetch(joinUrl(s.baseUrl, "/models"), { method: "GET", headers: authHeaders() });
+  const conf = imageConf();
+  if (!conf.apiKey) throw new Error("还没有填写图像接口密钥");
+  const res = await fetch(joinUrl(conf.baseUrl, "/models"), { method: "GET", headers: headersOf(conf) });
   if (!res.ok) throw new Error(await errText(res));
   const json = await res.json();
   const arr = Array.isArray(json.data) ? json.data : Array.isArray(json.models) ? json.models : Array.isArray(json) ? json : [];
@@ -1051,6 +1081,17 @@ function openSettings() {
     <div class="field"><label>文本模型</label><input data-bind="chatModel" value="${esc(s.chatModel)}" /></div>
     <div class="field"><label>图像模型</label><input data-bind="imageModel" value="${esc(s.imageModel)}" /></div>
 
+    <div class="kicker" style="margin-top:10px">文本接口（可选，留空用上面）</div>
+    <div class="note">用于「AI 文本」节点。想用 DeepSeek：地址填 https://api.deepseek.com/v1，密钥填 DeepSeek 的 Key，上面的文本模型填 deepseek-chat。</div>
+    <div class="chips"><button class="chip blue" data-act="useDeepseek">一键填 DeepSeek 地址</button></div>
+    <div class="field"><label>文本接口地址</label><input data-bind="textBaseUrl" value="${esc(s.textBaseUrl)}" placeholder="留空 = 用上面的地址" /></div>
+    <div class="field"><label>文本接口密钥</label><input data-bind="textApiKey" type="password" value="${esc(s.textApiKey)}" placeholder="留空 = 用上面的密钥" /></div>
+
+    <div class="kicker" style="margin-top:10px">图像接口（可选，留空用上面）</div>
+    <div class="note">用于出图。DeepSeek 没有图像模型，出图请指向智谱 / 硅基流动 / 百炼等。</div>
+    <div class="field"><label>图像接口地址</label><input data-bind="imageBaseUrl" value="${esc(s.imageBaseUrl)}" placeholder="留空 = 用上面的地址" /></div>
+    <div class="field"><label>图像接口密钥</label><input data-bind="imageApiKey" type="password" value="${esc(s.imageApiKey)}" placeholder="留空 = 用上面的密钥" /></div>
+
     <div class="kicker" style="margin-top:10px">视频接口</div>
     <div class="chips">${VIDEO_PRESETS.map(p => `<button class="chip amber ${s.videoProvider === p.key ? "active" : ""}" data-act="videoPreset" data-key="${p.key}">${p.name}</button>`).join("")}</div>
     <div class="note">${esc((VIDEO_PRESETS.find(p => p.key === s.videoProvider) || {}).note || "")}</div>
@@ -1063,7 +1104,7 @@ function openSettings() {
       <button class="btn" data-act="openModels">模型库</button>
     </div>
     <div id="testResult" class="note"></div>
-    <div class="note warn" style="margin-top:8px">浏览器直连第三方 API 可能被 CORS 拦截。若测试失败但密钥无误，请部署一个转发代理并把 Base URL 指向代理地址。</div>`;
+    <div class="note warn" style="margin-top:8px">DeepSeek 只有文本能力（deepseek-chat / deepseek-reasoner），不能出图、不能出视频。</div>`;
   openSheet("settings", { title: "接口设置", sub: "OpenAI 兼容接口 · 密钥只存本机", body });
 }
 
@@ -1260,6 +1301,12 @@ sheetsEl.addEventListener("click", e => {
         if (box) box.textContent = `失败：${err.message}`;
       }
     })();
+  } else if (act === "useDeepseek") {
+    state.settings.textBaseUrl = "https://api.deepseek.com/v1";
+    state.settings.chatModel = "deepseek-chat";
+    saveSettings();
+    openSettings();
+    toast("已填 DeepSeek 地址，接着填文本接口密钥");
   } else if (act === "openModels") openModels();
   else if (act === "fetchModels") fetchModelsToSheet();
   else if (act === "useImage") {

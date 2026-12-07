@@ -38,6 +38,16 @@ python3 -m http.server 8080
 
 密钥只存在浏览器 `localStorage`，不会上传到任何第三方（除了你配置的模型服务商）。
 
+### 文本用 DeepSeek、出图用别家
+
+DeepSeek 只有文本模型（`deepseek-chat` / `deepseek-reasoner`），**没有图像和视频生成**。应用把两套接口拆开了：
+
+1. 设置 → 「图像接口」：指向能出图的服务商（智谱 `https://open.bigmodel.cn/api/paas/v4`、硅基流动 `https://api.siliconflow.cn/v1`、百炼等），填对应密钥与图像模型
+2. 设置 → 「文本接口」：点「一键填 DeepSeek 地址」，密钥填 DeepSeek 的 Key，文本模型保持 `deepseek-chat`
+3. 「AI 文本」节点会用 DeepSeek 扩写/翻译，出图仍走图像服务商
+
+两处留空都会回退到最上面的主接口。硅基流动已确认开放 CORS（`Access-Control-Allow-Origin: *`），网页版可直连。
+
 ### 关于 CORS（网页版必看）
 
 浏览器直连第三方 API 时，如果服务商不允许跨域，会报 CORS 错误。解决办法：
